@@ -1,0 +1,4 @@
+appId: com.sample.sample
+---
+- launchApp:
+    clearState: true

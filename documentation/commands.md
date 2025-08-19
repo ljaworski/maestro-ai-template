@@ -1,0 +1,43 @@
+# Commands
+
+- [addMedia](./details/addMedia.md): Add PNG, JPEG, GIF, or MP4 media to device gallery in Maestro tests.
+- [assertVisible](./details/assertVisible.md): Confirm element visibility with assertVisible, waiting for appearance and state checks.
+- [assertNotVisible](./details/assertNotVisible.md): Verify element disappearance with assertNotVisible using text, ID, or properties.
+- [assertTrue](./details/assertTrue.md): Assert JavaScript expressions are true in Maestro flows.
+- [assertWithAI](./details/assertWithAI.md): Verify complex UI with AI descriptions in Maestro and generate reports.
+- [assertNoDefectsWithAi](./details/assertNoDefectsWithAI.md): Detect UI defects like clipped text or overlaps using experimental AI in Maestro and generate reports.
+- [back](./details/back.md): Navigate back on Android with back command in Maestro UI tests.
+- [clearKeychain](./details/clearKeychain.md): Clear iOS keychain passwords in Maestro for clean test states.
+- [clearState](./details/clearState.md): Remove all app data with clearState in Maestro for fresh test starts.
+- [copyTextFrom](./details/copyTextFrom.md): Copy text from elements and store in maestro.copiedText for reuse in tests or scripts.
+- [evalScript](./details/evalScript.md): Run inline JavaScript snippets in Maestro YAML for quick tasks.
+- [eraseText](./details/eraseText.md): Remove characters from text fields with eraseText in Maestro by specifying count.
+- [extendedWaitUntil](./details/extendedWaitUntil.md): Wait for elements to appear or disappear with timeout in Maestro.
+- [extractTextWithAI](./details/extractTextWithAI.md): Extract text from images or elements without ID using AI in Maestro and store in variables.
+- [hideKeyboard](./details/hideKeyboard.md): Hide virtual keyboard in Maestro tests; note potential instability on iOS.
+- [inputText](./details/inputText.md): Enter text into fields in Maestro, including random emails, names, or numbers with length.
+- [killApp](./details/killApp.md): Terminate app on Android with killApp (stopApp on iOS and Web) to test restarts.
+- [launchApp](./details/launchApp.md): Launch app in Maestro with appId, clear state/keychain, and launch arguments.
+- [openLink](./details/openLink.md): Open links or deep links in apps or browser with Maestro, bypassing iOS security.
+- [pressKey](./details/pressKey.md)
+- [pasteText](./details/pasteText.md): Paste copied text into focused fields in Maestro from copyTextFrom.
+- [repeat](./details/repeat.md)
+- [retry](./details/retry.md)
+- [runFlow](./details/runFlow.md)
+- [runScript](./details/runScript.md)
+- [scroll](./details/scroll.md)
+- [scrollUntilVisible](./details/scrollUntilVisible.md)
+- [setAirplaneMode](./details/setAirplaneMode.md)
+- [setLocation](./details/setLocation.md)
+- [setOrientation](./details/setOrientation.md)
+- [startRecording](./details/startRecording.md)
+- [stopApp](./details/stopApp.md)
+- [stopRecording](./details/stopRecording.md)
+- [swipe](./details/swipe.md)
+- [takeScreenshot](./details/takeScreenshot.md)
+- [toggleAirplaneMode](./details/toggleAirplaneMode.md)
+- [tapOn](./details/tapOn.md)
+- [doubleTapOn](./details/doubleTapOn.md): Double tap elements or points in Maestro with configurable delay and selectors. Part of Maestro testing tutorial.
+- [longPressOn](./details/longPressOn.md): Long press elements or points in Maestro to trigger actions using tapOn selectors. Follows test automation best practices.
+- [travel](./details/travel.md)
+- [waitForAnimationToEnd](./details/waitForAnimationToEnd.md)
